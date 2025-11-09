@@ -1,0 +1,84 @@
+{
+  "profesores": [
+    {
+      "id": 1,
+      "username": "profesor1",
+      "password": "admin123",
+      "tipo": "profesor",
+      "nombre": "Dr. Juan Pérez",
+      "email": "juan.perez@universidad.edu"
+    },
+    {
+      "id": 2,
+      "username": "profesor2",
+      "password": "admin123",
+      "tipo": "profesor",
+      "nombre": "Dra. María González",
+      "email": "maria.gonzalez@universidad.edu"
+    },
+    {
+      "id": 3,
+      "username": "profesor3",
+      "password": "admin123",
+      "tipo": "profesor",
+      "nombre": "Dr. Carlos Rodríguez",
+      "email": "carlos.rodriguez@universidad.edu"
+    },
+    {
+      "id": 4,
+      "username": "profesor4",
+      "password": "admin123",
+      "tipo": "profesor",
+      "nombre": "Dra. Ana Martínez",
+      "email": "ana.martinez@universidad.edu"
+    },
+    {
+      "id": 5,
+      "username": "profesor5",
+      "password": "admin123",
+      "tipo": "profesor",
+      "nombre": "Dr. Luis Fernández",
+      "email": "luis.fernandez@universidad.edu"
+    },
+    {
+      "id": 6,
+      "username": "profesor6",
+      "password": "admin123",
+      "tipo": "profesor",
+      "nombre": "Dra. Laura Sánchez",
+      "email": "laura.sanchez@universidad.edu"
+    },
+    {
+      "id": 7,
+      "username": "profesor7",
+      "password": "admin123",
+      "tipo": "profesor",
+      "nombre": "Dr. Roberto Torres",
+      "email": "roberto.torres@universidad.edu"
+    },
+    {
+      "id": 8,
+      "username": "profesor8",
+      "password": "admin123",
+      "tipo": "profesor",
+      "nombre": "Dra. Patricia Ramírez",
+      "email": "patricia.ramirez@universidad.edu"
+    },
+    {
+      "id": 9,
+      "username": "profesor9",
+      "password": "admin123",
+      "tipo": "profesor",
+      "nombre": "Dr. Fernando Díaz",
+      "email": "fernando.diaz@universidad.edu"
+    },
+    {
+      "id": 10,
+      "username": "profesor10",
+      "password": "admin123",
+      "tipo": "profesor",
+      "nombre": "Dra. Isabel Morales",
+      "email": "isabel.morales@universidad.edu"
+    }
+  ]
+}

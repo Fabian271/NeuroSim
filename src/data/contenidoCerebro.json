@@ -1,0 +1,138 @@
+{
+    "lobulos": [
+      {
+        "id": "frontal",
+        "nombre": "Lóbulo Frontal",
+        "descripcion": "Ubicado en la parte delantera del cerebro, es el centro de control de la personalidad y el comportamiento.",
+        "funciones": [
+          "Planificación y toma de decisiones",
+          "Control motor voluntario",
+          "Resolución de problemas",
+          "Personalidad y comportamiento social",
+          "Producción del habla (área de Broca)"
+        ],
+        "color": "#FF6B6B"
+      },
+      {
+        "id": "parietal",
+        "nombre": "Lóbulo Parietal",
+        "descripcion": "Procesa información sensorial del cuerpo y el espacio.",
+        "funciones": [
+          "Procesamiento de información táctil",
+          "Percepción espacial",
+          "Procesamiento de números y cálculos",
+          "Integración sensorial"
+        ],
+        "color": "#4ECDC4"
+      },
+      {
+        "id": "temporal",
+        "nombre": "Lóbulo Temporal",
+        "descripcion": "Procesa información auditiva y está involucrado en la memoria.",
+        "funciones": [
+          "Procesamiento auditivo",
+          "Comprensión del lenguaje (área de Wernicke)",
+          "Memoria a largo plazo",
+          "Reconocimiento facial"
+        ],
+        "color": "#45B7D1"
+      },
+      {
+        "id": "occipital",
+        "nombre": "Lóbulo Occipital",
+        "descripcion": "Centro de procesamiento visual del cerebro.",
+        "funciones": [
+          "Procesamiento de información visual",
+          "Reconocimiento de colores",
+          "Percepción de movimiento",
+          "Identificación de objetos"
+        ],
+        "color": "#96CEB4"
+      }
+    ],
+    "sistemaLimbico": [
+      {
+        "id": "amigdala",
+        "nombre": "Amígdala",
+        "descripcion": "Centro de procesamiento emocional del cerebro.",
+        "funciones": [
+          "Procesamiento de emociones (miedo, placer)",
+          "Respuesta de lucha o huida",
+          "Memoria emocional",
+          "Toma de decisiones"
+        ]
+      },
+      {
+        "id": "hipocampo",
+        "nombre": "Hipocampo",
+        "descripcion": "Esencial para la formación de nuevos recuerdos.",
+        "funciones": [
+          "Formación de memoria a largo plazo",
+          "Memoria espacial y navegación",
+          "Consolidación de recuerdos"
+        ]
+      },
+      {
+        "id": "talamo",
+        "nombre": "Tálamo",
+        "descripcion": "Estación de relevo para la información sensorial.",
+        "funciones": [
+          "Relevo de información sensorial",
+          "Regulación del sueño y vigilia",
+          "Conciencia y alerta"
+        ]
+      },
+      {
+        "id": "hipotalamo",
+        "nombre": "Hipotálamo",
+        "descripcion": "Regula funciones corporales básicas.",
+        "funciones": [
+          "Regulación de temperatura corporal",
+          "Control del hambre y sed",
+          "Regulación hormonal",
+          "Ciclos de sueño"
+        ]
+      }
+    ],
+    "sistemaNervioso": [
+      {
+        "id": "cerebro",
+        "nombre": "Cerebro",
+        "descripcion": "Órgano principal del sistema nervioso central.",
+        "partes": ["Corteza cerebral", "Ganglios basales", "Cuerpo calloso"]
+      },
+      {
+        "id": "cerebelo",
+        "nombre": "Cerebelo",
+        "descripcion": "Coordina el movimiento y el equilibrio.",
+        "funciones": [
+          "Coordinación motora",
+          "Balance y equilibrio",
+          "Precisión de movimientos",
+          "Aprendizaje motor"
+        ]
+      },
+      {
+        "id": "tronco-encefalico",
+        "nombre": "Tronco Encefálico",
+        "descripcion": "Controla funciones vitales automáticas.",
+        "funciones": [
+          "Regulación de respiración",
+          "Control del ritmo cardíaco",
+          "Presión arterial",
+          "Reflejos básicos"
+        ]
+      },
+      {
+        "id": "medula-espinal",
+        "nombre": "Médula Espinal",
+        "descripcion": "Autopista de comunicación entre el cerebro y el cuerpo.",
+        "funciones": [
+          "Transmisión de señales nerviosas",
+          "Reflejos espinales",
+          "Control motor",
+          "Procesamiento sensorial"
+        ]
+      }
+    ]
+  }

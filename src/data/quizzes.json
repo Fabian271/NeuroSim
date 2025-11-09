@@ -1,0 +1,80 @@
+{
+    "lobulos": [
+      {
+        "id": 1,
+        "pregunta": "¿Qué lóbulo es responsable de la planificación y toma de decisiones?",
+        "opciones": ["Frontal", "Parietal", "Temporal", "Occipital"],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 2,
+        "pregunta": "¿Qué lóbulo procesa la información visual?",
+        "opciones": ["Frontal", "Parietal", "Temporal", "Occipital"],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 3,
+        "pregunta": "¿En qué lóbulo se encuentra el área de Broca?",
+        "opciones": ["Frontal", "Parietal", "Temporal", "Occipital"],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 4,
+        "pregunta": "¿Qué lóbulo procesa información auditiva?",
+        "opciones": ["Frontal", "Parietal", "Temporal", "Occipital"],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 5,
+        "pregunta": "¿Qué lóbulo está involucrado en la percepción espacial?",
+        "opciones": ["Frontal", "Parietal", "Temporal", "Occipital"],
+        "respuestaCorrecta": 1
+      }
+    ],
+    "sistemaLimbico": [
+      {
+        "id": 1,
+        "pregunta": "¿Qué estructura es el centro de procesamiento emocional?",
+        "opciones": ["Hipocampo", "Amígdala", "Tálamo", "Hipotálamo"],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 2,
+        "pregunta": "¿Qué estructura es esencial para formar nuevos recuerdos?",
+        "opciones": ["Hipocampo", "Amígdala", "Tálamo", "Hipotálamo"],
+        "respuestaCorrecta": 0
+      },
+      {
+        "id": 3,
+        "pregunta": "¿Qué estructura regula la temperatura corporal?",
+        "opciones": ["Hipocampo", "Amígdala", "Tálamo", "Hipotálamo"],
+        "respuestaCorrecta": 3
+      },
+      {
+        "id": 4,
+        "pregunta": "¿Qué actúa como estación de relevo para información sensorial?",
+        "opciones": ["Hipocampo", "Amígdala", "Tálamo", "Hipotálamo"],
+        "respuestaCorrecta": 2
+      }
+    ],
+    "sistemaNervioso": [
+      {
+        "id": 1,
+        "pregunta": "¿Qué estructura coordina el movimiento y el equilibrio?",
+        "opciones": ["Cerebro", "Cerebelo", "Tronco encefálico", "Médula espinal"],
+        "respuestaCorrecta": 1
+      },
+      {
+        "id": 2,
+        "pregunta": "¿Qué controla funciones vitales como la respiración?",
+        "opciones": ["Cerebro", "Cerebelo", "Tronco encefálico", "Médula espinal"],
+        "respuestaCorrecta": 2
+      },
+      {
+        "id": 3,
+        "pregunta": "¿Qué transmite señales entre el cerebro y el cuerpo?",
+        "opciones": ["Cerebro", "Cerebelo", "Tronco encefálico", "Médula espinal"],
+        "respuestaCorrecta": 3
+      }
+    ]
+  }
